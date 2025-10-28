@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Yuvashree M - VLSI Design Engineer specializing in RTL design, verification, and embedded systems">
+    <meta property="og:title" content="Yuvashree M - VLSI Design Portfolio">
+    <meta property="og:description" content="VLSI Design Engineer with expertise in digital design and hardware description languages">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Yuvashree M - VLSI Design Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-content">
+            <div class="profile-section">
+                <div class="profile-image-wrapper">
+                    <img src="public/Passport_1.jpg" alt="Yuvashree M Profile" class="profile-image" loading="lazy">
+                </div>
+                <h2 class="profile-name">Yuvashree M</h2>
+                <p class="profile-title">VLSI Design Engineer</p>
+            </div>
+
+            <nav class="sidebar-nav" aria-label="Main navigation">
+                <a href="#home" class="nav-link active" data-section="home">
+                    <span class="nav-icon">🏠</span>
+                    <span class="nav-text">Home</span>
+                </a>
+                <a href="#about" class="nav-link" data-section="about">
+                    <span class="nav-icon">👤</span>
+                    <span class="nav-text">About</span>
+                </a>
+                <a href="#education" class="nav-link" data-section="education">
+                    <span class="nav-icon">🎓</span>
+                    <span class="nav-text">Education</span>
+                </a>
+                <a href="#skills" class="nav-link" data-section="skills">
+                    <span class="nav-icon">💻</span>
+                    <span class="nav-text">Skills</span>
+                </a>
+                <a href="#projects" class="nav-link" data-section="projects">
+                    <span class="nav-icon">🚀</span>
+                    <span class="nav-text">Projects</span>
+                </a>
+                <a href="#internships" class="nav-link" data-section="internships">
+                    <span class="nav-icon">💼</span>
+                    <span class="nav-text">Internships</span>
+                </a>
+                <a href="#certificates" class="nav-link" data-section="certificates">
+                    <span class="nav-icon">🏆</span>
+                    <span class="nav-text">Certificates</span>
+                </a>
+                <a href="#contact" class="nav-link" data-section="contact">
+                    <span class="nav-icon">📧</span>
+                    <span class="nav-text">Contact</span>
+                </a>
+            </nav>
+
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/yuvashree-m-491614284" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                </a>
+                <a href="mailto:yuvasuba25@gmail.com" aria-label="Email">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M0 3v18h24v-18h-24zm21.518 2l-9.518 7.713-9.518-7.713h19.036zm-19.518 14v-11.817l10 8.104 10-8.104v11.817h-20z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+            <span class="theme-icon">🌙</span>
+        </button>
+    </aside>
+
+    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <main id="main" class="main-content">
+        <section id="home" class="section hero-section">
+            <canvas id="particleCanvas" class="particle-canvas"></canvas>
+            <div class="hero-content">
+                <h1 class="hero-title">Hi, I'm <span class="highlight">Yuvashree M</span></h1>
+                <p class="hero-subtitle">
+                    <span class="typewriter" id="typewriter"></span>
+                </p>
+                <p class="hero-description">
+                    Aspiring VLSI Design Engineer with expertise in digital design, RTL verification, hardware description languages and Embedded System.
+                    Passionate about creating innovative solutions in semiconductor design.
+                </p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#projects" class="btn btn-secondary">View Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="about-intro">
+                            I'm a dedicated Electronics and Communication Engineering student at Chettinad College of Engineering and Technology,
+                            specializing in VLSI Design and Verification. With a strong academic record of 8.092 CGPA, I combine theoretical
+                            knowledge with practical experience gained through extensive internships and hands-on projects.
+                        </p>
+                        <div class="about-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Location</span>
+                                <span class="detail-value">Pudukkottai, Tamil Nadu, India</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Email</span>
+                                <span class="detail-value">yuvasuba25@gmail.com</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Phone</span>
+                                <span class="detail-value">+91 9025574304</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Languages</span>
+                                <span class="detail-value">Tamil, English</span>
+                            </div>
+                        </div>
+                        <div class="about-objective">
+                            <h3>Career Objective</h3>
+                            <p>
+                                Seeking a role in the VLSI domain to apply my knowledge of digital design and hardware description languages,
+                                while gaining practical experience in RTL design, simulation, and verification.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="section education-section">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="education-timeline" id="educationTimeline"></div>
+            </div>
+        </section>
+
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills-grid" id="skillsGrid"></div>
+            </div>
+        </section>
+
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="vlsi">VLSI</button>
+                    <button class="filter-btn" data-filter="embedded">Embedded</button>
+                    <button class="filter-btn" data-filter="ml">Machine Learning</button>
+                </div>
+                <div class="projects-grid" id="projectsGrid"></div>
+            </div>
+        </section>
+
+        <section id="internships" class="section internships-section">
+            <div class="container">
+                <h2 class="section-title">Internships & Training</h2>
+                <div class="internships-grid" id="internshipsGrid"></div>
+            </div>
+        </section>
+
+        <section id="certificates" class="section certificates-section">
+            <div class="container">
+                <h2 class="section-title">Certifications & Achievements</h2>
+                <div class="certificates-carousel-wrapper">
+                    <button class="carousel-btn prev" id="carouselPrev" aria-label="Previous certificate">‹</button>
+                    <div class="certificates-carousel" id="certificatesCarousel"></div>
+                    <button class="carousel-btn next" id="carouselNext" aria-label="Next certificate">›</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Let's Connect</h3>
+                        <p>I'm always interested in hearing about new opportunities in VLSI design and verification. Feel free to reach out!</p>
+                        <div class="contact-methods">
+                            <div class="contact-method">
+                                <span class="contact-icon">📧</span>
+                                <div>
+                                    <strong>Email</strong>
+                                    <a href="mailto:yuvasuba25@gmail.com">yuvasuba25@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-method">
+                                <span class="contact-icon">📱</span>
+                                <div>
+                                    <strong>Phone</strong>
+                                    <a href="tel:+919025574304">+91 9025574304</a>
+                                </div>
+                            </div>
+                            <div class="contact-method">
+                                <span class="contact-icon">🔗</span>
+                                <div>
+                                    <strong>LinkedIn</strong>
+                                    <a href="https://www.linkedin.com/in/yuvashree-m-491614284" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+                                </div>
+                            </div>
+                            <div class="contact-method">
+                                <span class="contact-icon">🌐</span>
+                                <div>
+                                    <strong>GitHub</strong>
+                                    <a href="https://github.com/yuvasuba25-gif/" target="_blank" rel="noopener noreferrer">Connect on GitHub</a>
+                                </div>
+                            </div>                            
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Yuvashree M. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+    <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+            <h3 id="modalTitle"></h3>
+            <p id="modalDescription"></p>
+            <div id="modalTechnologies"></div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
